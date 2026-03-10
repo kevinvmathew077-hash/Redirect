@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Redirecting...</title>
+
+<script>
+// After a short delay, send the user back to the homepage
+window.onload = function () {
+    setTimeout(function () {
+        window.location.href = "index.html";
+    }, 2000);
+};
+</script>
+
+<style>
+body{
+font-family: Arial, sans-serif;
+background:#f4f6f8;
+margin:0;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+}
+
+.box{
+background:white;
+padding:30px;
+border-radius:10px;
+text-align:center;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="box">
+<h2>Authorization Complete</h2>
+<p>You will be redirected to the website shortly.</p>
+</div>
+
+</body>
+</html>
